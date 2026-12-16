@@ -1,0 +1,626 @@
+\begin{thebibliography}{68}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Wang et~al.(2025)Wang, Yan, Ding, Li, Zhang, and
+  Du]{Wang2025Classroom}
+Wanjun Wang, Yan Yan, Runxia Ding, Yuan Li, Hui Zhang, and Lei Du.
+\newblock Classroom {Attention} {Detection} {Model} through {Multimodal} {Data}
+  {Fusion}.
+\newblock In \emph{2025 5th {International} {Conference} on {Digital} {Society}
+  and {Intelligent} {Systems} ({DSInS})}, pages 310--314. IEEE, nov 7 2025.
+\newblock \doi{10.1109/dsins68311.2025.11329999}.
+\newblock URL \url{http://dx.doi.org/10.1109/DSInS68311.2025.11329999}.
+
+\bibitem[Kong et~al.(2025)Kong, Isleem, Aluvalu, Tejani, and
+  Metwally]{Kong2025Real}
+Kai Kong, Haytham~F. Isleem, Rajanikanth Aluvalu, Ghanshyam~G. Tejani, and
+  Ahmed Sayed~M. Metwally.
+\newblock Real-time cognitive and emotional state tracking in intelligent
+  tutoring systems for enhanced learning outcomes.
+\newblock \emph{Journal of Big Data}, 2025.
+\newblock \doi{10.1186/s40537-025-01333-0}.
+
+\bibitem[Huang et~al.(2025)Huang, Chen, Zhou, Cai, Zhai, Zhang, and
+  Zhan]{Huang2025LightEdu}
+Chenjia Huang, Yanlin Chen, Bocheng Zhou, Xiuqi Cai, Ziying Zhai, Jiaru Zhang,
+  and Yan Zhan.
+\newblock Lightedu-{Net}: Noise-{Resilient} {Multimodal} {Edge} {Intelligence}
+  for {Student}-{State} {Monitoring} in {Resource}-{Limited} {Environments}.
+\newblock \emph{Sensors}, 2025.
+\newblock \doi{10.3390/s25247529}.
+\newblock URL
+  \url{https://www.mdpi.com/1424-8220/25/24/7529/pdf?version=1765458189}.
+
+\bibitem[Feng(2025)]{Feng2025Deep}
+Feng Feng.
+\newblock Deep learning-based model for analyzing student engagement in
+  activities.
+\newblock \emph{Scientific Reports}, 2025.
+\newblock \doi{10.1038/s41598-025-32521-w}.
+\newblock URL
+  \url{https://www.nature.com/articles/s41598-025-32521-w_reference.pdf}.
+
+\bibitem[Mishra et~al.(2025)Mishra, Savadekar, Arora, Pramanik, V, and
+  V]{Mishra2025Understanding}
+Debasmita Mishra, Priyanka Savadekar, Neha Arora, Srabana Pramanik, A.~V, and
+  A.~V.
+\newblock Understanding {Student} {Engagement} in {Online} {Classes}: A
+  {Multimodal} {Digital} {Body} {Language} {Approach}.
+\newblock \emph{2025 International Conference on Sustainability, Innovation \&
+  Technology (ICSIT)}, 2025.
+\newblock \doi{10.1109/ICSIT65336.2025.11294692}.
+
+\bibitem[Zheng et~al.(2025)Zheng, Li, and Liu]{Zheng2025Real}
+Ke~Zheng, Wanyi Li, and Kaile Liu.
+\newblock Real-{Time} {Multimodal} {Student} {Behavior} {Analysis} in {Smart}
+  {Classroom} {Environments}.
+\newblock \emph{2025 4th International Conference on Artificial Intelligence,
+  Internet of Things and Cloud Computing Technology (AIoTC)}, 2025.
+\newblock \doi{10.1109/AIoTC66747.2025.11198660}.
+
+\bibitem[Xu(2025)]{Xu2025IoT}
+Bingxin Xu.
+\newblock Iot-based multimodal learning framework for predicting student
+  engagement in {English} education.
+\newblock In Yaxian Li, Vitaliy Mezhuyev, and Zongzhi Li, editors, \emph{Second
+  {International} {Conference} on {Intelligent} {Transportation} and {Smart}
+  {Cities} ({ICITSC} 2025)}, page 109. SPIE, jun 18 2025.
+\newblock \doi{10.1117/12.3075528}.
+\newblock URL \url{http://dx.doi.org/10.1117/12.3075528}.
+
+\bibitem[Liu et~al.(2025)Liu, Chen, and Liu]{Liu2025Research}
+Yanling Liu, Yanlun Chen, and Qian Liu.
+\newblock Research on {Multimodal} {Artificial} {Intelligence} {Teaching}
+  {Assistant} for {Intelligent} {Teaching} in {Higher} {Education} {Courses}.
+\newblock \emph{Proceedings of the 2025 International Conference on Digital
+  Education and Information Technology}, 2025.
+\newblock \doi{10.1145/3732299.3732324}.
+\newblock URL \url{https://dl.acm.org/doi/pdf/10.1145/3732299.3732324}.
+
+\bibitem[He(2026)]{He2026Multimodal}
+Peirong He.
+\newblock A {Multimodal} {Affective} {Computing} {Framework} for {RealTime}
+  {Student} {Engagement} {Assessment} in {IoTEnabled} {English} {Classrooms}:
+  An {EdgeCloud} {Collaborative} {Approach}.
+\newblock \emph{Internet Technology Letters}, 2026.
+\newblock \doi{10.1002/itl2.70223}.
+
+\bibitem[Fang et~al.(2026)Fang, Mu, Xing, Chen, and Wong]{Fang2026Multimodal}
+Hao Fang, Aiwei Mu, Guosheng Xing, Xingyu Chen, and Seng~Yue Wong.
+\newblock Multimodal {Engagement} and {Sentiment} {Analytics} in {Health}
+  {Science} {Education}: A {Learning} {Analytics} {Framework} {Integrating}
+  {AI} and {Pedagogical} {Theory}.
+\newblock \emph{International Review of Research in Open and Distance
+  Learning}, 2026.
+\newblock \doi{10.19173/irrodl.v27i1.8868}.
+\newblock URL
+  \url{https://www.irrodl.org/index.php/irrodl/article/download/8868/6388}.
+
+\bibitem[Xie et~al.(2026)Xie, Wang, Wang, Liang, Liu, and
+  Miao]{Xie2026Multimodal}
+Congcong Xie, Di~Wang, Quan Wang, Xiao Liang, Ruyi Liu, and Qiguang Miao.
+\newblock Multimodal {Latent} {Temporal} {Modeling} for {Continuous}
+  {Engagement} {Assessment} in {Online} {Education}.
+\newblock \emph{IEEE Transactions on Learning Technologies}, 2026.
+\newblock \doi{10.1109/TLT.2026.3656606}.
+
+\bibitem[Zedan et~al.(2026)Zedan, Jabali, and Raiyn]{Zedan2026Detecting}
+Fatima Zedan, Rana~R. Jabali, and J.~Raiyn.
+\newblock Detecting {Student} {Inattention} {Using} {Deep} {Learning} and
+  {Behavioral} {Analysis}.
+\newblock \emph{Journal of International Education and Practice}, 2026.
+\newblock \doi{10.30564/jiep.v9i1.12512}.
+
+\bibitem[Stidi and Nasser(2025)]{Stidi2025Multi}
+Michael Stidi and Maged Nasser.
+\newblock Multi-{Modal} {Student} {Engagement} {Detection} {Using} {Eye}-{Gaze}
+  and {Posture} {Analysis} under {Obstructed} {Conditions}.
+\newblock \emph{International Journal of Teaching, Learning and Education},
+  2025.
+\newblock \doi{10.22161/ijtle.4.6.3}.
+\newblock URL
+  \url{https://ijtle.com/public/img/uploads/file/pdf/3IJTLE-1020251-Multi-Modal.pdf}.
+
+\bibitem[Begum and Priya(2025)]{Begum2025Adaptive}
+Fahmida Begum and Ulaga Priya.
+\newblock Adaptive {Heterogeneous} {Multi}-{Model} {Ensemble} {Framework} for
+  {Modeling} and {Enhancing} {Student} {Engagement} {Using} {Multimodal}
+  {Educational} {Data}.
+\newblock \emph{International Conference on Advanced Communication Technology},
+  2025.
+\newblock \doi{10.1109/ICACT67549.2025.11351405}.
+
+\bibitem[Xie et~al.(2025)Xie, Li, Lu, Pang, Song, and Lu]{Xie2025MSC}
+Nan Xie, Zhengxu Li, Haipeng Lu, Wei Pang, Jiayin Song, and Beier Lu.
+\newblock Msc-{Trans}: A {Multi}-{Feature}-{Fusion} {Network} {With} {Encoding}
+  {Structure} for {Student} {Engagement} {Detecting}.
+\newblock \emph{IEEE Transactions on Learning Technologies}, 2025.
+\newblock \doi{10.1109/TLT.2025.3530457}.
+
+\bibitem[Yang(2025)]{Yang2025Research}
+Rihan Yang.
+\newblock Research on {Classroom} {Management} and {Student} {Engagement}
+  {Analysis} {System} {Based} on {Artificial} {Intelligence}.
+\newblock \emph{Proceedings of the 2nd Guangdong-Hong Kong-Macao Greater Bay
+  Area International Conference on Digital Economy and Artificial
+  Intelligence}, 2025.
+\newblock \doi{10.1145/3745238.3745454}.
+\newblock URL \url{https://dl.acm.org/doi/pdf/10.1145/3745238.3745454}.
+
+\bibitem[Hui et~al.(2025)Hui, Li, and Jian]{Hui2025Behavior}
+Jiang Hui, Yuelong Li, and Zhang Jian.
+\newblock Behavior {AnalysisAssisted} {Classroom} {Teaching} {Based} on
+  {MultiRepresentation} {Computer} {Vision} {Under} the {Industrial} {Internet}
+  of {Things} {Framework}.
+\newblock \emph{Internet Technology Letters}, 2025.
+\newblock \doi{10.1002/itl2.70079}.
+
+\bibitem[Jiang and Liu(2025)]{Jiang2025Analysis}
+Yan Jiang and Gan Liu.
+\newblock Analysis of {Intelligent} {Classroom} {Design} for {Ideological} and
+  {Political} {Education} using {Cognitive}-{Contextual} {Adaptive} {Classroom}
+  {Framework}.
+\newblock \emph{2025 International Conference on Communication, Computer, and
+  Information Technology (IC3IT)}, 2025.
+\newblock \doi{10.1109/IC3IT66137.2025.11341511}.
+
+\bibitem[Zhang et~al.(2025)Zhang, Park, Menon, Ranade, Yu, and
+  Tan]{Zhang2025Are}
+Linghan Zhang, Jung~Yeon Park, N.~Menon, N.~Ranade, Bo~Yu, and Sheng Tan.
+\newblock Are {You} {With} {Us}? {A} {Real}-{Time} {Engagement} {Analytics}
+  with {Machine} {Learning} in {Online} {Learning} {Environments}.
+\newblock \emph{Interacci{\' o}n}, 2025.
+\newblock \doi{10.1007/978-3-031-94153-5_44}.
+
+\bibitem[Zhang(2025)]{Zhang2025Student}
+Tao Zhang.
+\newblock Student {Behavior} {Prediction} in {Physical} {Education} {Using}
+  {Machine} {Learning} and {Behavioral} {Big} {Data}.
+\newblock \emph{Proceedings of the 2025 2nd International Conference on Big
+  Data and Digital Management}, 2025.
+\newblock \doi{10.1145/3768801.3768911}.
+
+\bibitem[Deekshitha et~al.(2025)Deekshitha, Sharon, Mamatha, Jyothsna, and
+  Lakshmi]{Deekshitha2025AI}
+G.~Deekshitha, Sabolu Sharon, Sikkonda~Kuruva Mamatha, Patil~Varala Jyothsna,
+  and K.~Lakshmi.
+\newblock Ai-{Powered} {Real}-{Time} {Student} {Monitoring} and {Adaptive}
+  {Alert} {System} for {Virtual} {Learning} {Environments}.
+\newblock \emph{Proceedings of the 4th International Conference on Information
+  Technology, Civil Innovation, Science, and Management, ICITSM 2025, 28-29
+  April 2025, Tiruchengode, Tamil Nadu, India, Part I}, 2025.
+\newblock \doi{10.4108/eai.28-4-2025.2357781}.
+\newblock URL \url{http://eudl.eu/pdf/10.4108/eai.28-4-2025.2357781}.
+
+\bibitem[Hu and Gao(2025)]{Hu2025Facial}
+Xuhui Hu and Jian Gao.
+\newblock Facial expression recognition reveals students\textquoteright{}
+  engagement in online class: Correlations with six engagement measurements.
+\newblock \emph{PLoS ONE}, 2025.
+\newblock \doi{10.1371/journal.pone.0334232}.
+
+\bibitem[Soy and Tandon(2025)]{Soy2025Big}
+Aakansha Soy and Chand Tandon.
+\newblock Big {Data} {Visualisation} {Using} {Multimodal} {Learning} {Feedback}
+  {Analysis}.
+\newblock \emph{2025 IEEE 2nd International Conference on Green Industrial
+  Electronics and Sustainable Technologies (GIEST)}, 2025.
+\newblock \doi{10.1109/GIEST66547.2025.11387117}.
+
+\bibitem[Yu and Tian(2026)]{Yu2025Enhancing}
+Xin Yu and Yinghua Tian.
+\newblock Enhancing {Computer} {Education} through {IoT}-{Enabled} {Learning}
+  {Environments} {Leveraging} {Mobile} {Edge} {Computing} for {Real}-{Time}
+  {Feedback}.
+\newblock \emph{Systems and Soft Computing}, 2026.
+\newblock \doi{10.1016/j.sasc.2025.200433}.
+
+\bibitem[Kandasamy et~al.(2025)Kandasamy, Jose, Thiyagu, and
+  Archpaul]{K2025Smart}
+Vidhya Kandasamy, J.~K.~Liwin Jose, T.~M. Thiyagu, and Jenefa Archpaul.
+\newblock Smart focus: A deep learning-based student engagement tracking
+  system.
+\newblock In \emph{2025 6th International Conference on Inventive Research in
+  Computing Applications (ICIRCA)}. IEEE, June 2025.
+\newblock ISBN 979-8-3315-2142-4.
+\newblock \doi{10.1109/ICIRCA65293.2025.11089732}.
+\newblock URL \url{https://ieeexplore.ieee.org/document/11089732}.
+
+\bibitem[Singh et~al.(2025)Singh, E, and M.]{Singh2025MMSADA}
+Ruchi Singh, Ramanujam E, and N.~M.
+\newblock Mmsad---{A} multi-modal student attentiveness detection in smart
+  education using facial features and landmarks.
+\newblock \emph{Journal of Ambient Intelligence and Smart Environments}, 2025.
+\newblock \doi{10.1177/18761364251315239}.
+
+\bibitem[Shadaksharappa et~al.(2025)Shadaksharappa, Keerthan, Balakrishnan,
+  Chandan, and Deepak~Kumar]{B2025Student}
+B.~Shadaksharappa, S.~Keerthan, M.~H. Balakrishnan, R.~Chandan, and
+  G.~Deepak~Kumar.
+\newblock Student behavior analysis in class room.
+\newblock \emph{IJIRIS: International Journal of Innovative Research in
+  Information Security}, 11\penalty0 (09):\penalty0 523--526, November 2025.
+\newblock ISSN 2349-7017.
+\newblock \doi{10.26562/ijiris.2025.v1109.12}.
+\newblock URL
+  \url{https://www.ijiris.com/volumes/Vol11/iss-09/12.NVIS10091.pdf}.
+
+\bibitem[Mutharasi and Vijayalakshmi(2024)]{Dr2024Multimodal}
+T.~Mutharasi and S.~Vijayalakshmi.
+\newblock A multimodal deep learning approach to decoding student participation
+  in online classrooms.
+\newblock In \emph{2024 OITS International Conference on Information Technology
+  (OCIT)}, pages 149--154, Guntur, India, December 2024. IEEE.
+\newblock ISBN 979-8-3315-1040-4.
+\newblock \doi{10.1109/OCIT65031.2024.00035}.
+\newblock URL \url{https://ieeexplore.ieee.org/document/10973728/}.
+
+\bibitem[Matsuura et~al.(2025)Matsuura, Amano, and
+  Yamaguchi]{Matsuura2025Student}
+Masato Matsuura, Tatsuya Amano, and Hirozumi Yamaguchi.
+\newblock Student {Engagement} {Measurement} {Through} {Micro}-{Action}
+  {Detection} with {Multimodal} {Foundation} {Model}.
+\newblock \emph{International Conference on Mobile Computing and Ubiquitous
+  Networking}, 2025.
+\newblock \doi{10.23919/ICMU65253.2025.11219132}.
+
+\bibitem[Goh et~al.(2025)Goh, Juanatas, Juanatas, Goh, Ponio, and
+  Romero]{Goh2025Classroom}
+Marie Luvett~I. Goh, Irish~C. Juanatas, Roben~A. Juanatas, Joselito Eduard~E.
+  Goh, Elizer~D. Ponio, and Wilfredo~M. Romero.
+\newblock Classroom {Engagement} through {Real}-time {Student} {Attention}
+  {Analysis} using {YOLO} {V8}.
+\newblock \emph{International Conference on E-Education, E-Business,
+  E-Management, and E-Learning}, 2025.
+\newblock \doi{10.1109/IC4e65071.2025.11075414}.
+
+\bibitem[Zhao(2025)]{Zhao2025Ideological}
+Shuang Zhao.
+\newblock Ideological and {Political} {Classroom} {Student} {Behavior}
+  {Recognition} using {Conv} {Temporal} {Convolutional} {Network} with
+  {Attention} {Fusion} {Framework}.
+\newblock \emph{2025 International Conference on Communication, Computer, and
+  Information Technology (IC3IT)}, 2025.
+\newblock \doi{10.1109/IC3IT66137.2025.11341054}.
+
+\bibitem[Liu and He(2025)]{Liu2025Classroom}
+Lei Liu and Zhihua He.
+\newblock Classroom {Behavior} {Recognition} via {Transformer} and {Attention}
+  {Mechanism}: Application in {Teaching} {Quality} {Evaluation} for {AI}
+  {Medical} {Education}.
+\newblock \emph{Journal of Visualized Experiments}, 2025.
+\newblock \doi{10.3791/69052}.
+
+\bibitem[Sivasangari et~al.(2025)Sivasangari, Saranya, and
+  Uma~Maheswari]{V2025Multimodal}
+V.~Sivasangari, G.~Saranya, and B.~Uma~Maheswari.
+\newblock Multimodal engagement estimation for online teaching through facial
+  and postural analytics.
+\newblock In \emph{2025 5th International Conference on Ubiquitous Computing
+  and Intelligent Information Systems (ICUIS)}, Erode, India, November 2025.
+  IEEE.
+\newblock ISBN 979-8-3315-5284-8.
+\newblock \doi{10.1109/ICUIS67429.2025.11380296}.
+\newblock URL \url{https://ieeexplore.ieee.org/document/11380296}.
+
+\bibitem[Tong(2025)]{Tong2025Edge}
+Fangyin Tong.
+\newblock Edge-{Assisted} {CNN}-{Attention} {Model} for {Real}-{Time}
+  {Multimodal} {Learner} {State} {Recognition} in {IoT}-{Enhanced}
+  {Educational} {Systems}.
+\newblock \emph{Informatica}, 2025.
+\newblock \doi{10.31449/inf.v49i32.10569}.
+
+\bibitem[Ma(2024)]{Ma2024Construction}
+Fei Ma.
+\newblock Construction and {Evaluation} of {College} {English} {Translation}
+  {Teaching} {Model} {Based} on {Multimodal} {Integration}.
+\newblock \emph{Applied Mathematics and Nonlinear Sciences}, 2024.
+\newblock \doi{10.2478/amns-2024-1774}.
+\newblock URL \url{https://amns.sciendo.com/pdf/10.2478/amns-2024-1774}.
+
+\bibitem[Mallibhat(2024)]{Mallibhat2024Student}
+Kaushik Mallibhat.
+\newblock Student {Attention} {Detection} {Using} {Multimodal} {Data} {Fusion}.
+\newblock \emph{International Conference on Advanced Learning Technologies},
+  2024.
+\newblock \doi{10.1109/icalt61570.2024.00092}.
+
+\bibitem[Sukumaran and Manoharan(2024)]{Sukumaran2024Multimodal}
+Ajitha Sukumaran and Arun Manoharan.
+\newblock Multimodal {Engagement} {Recognition} {From} {Image} {Traits} {Using}
+  {Deep} {Learning} {Techniques}.
+\newblock \emph{IEEE Access}, 12:\penalty0 25228--25244, 2024.
+\newblock ISSN 2169-3536.
+\newblock \doi{10.1109/access.2024.3353053}.
+\newblock URL \url{http://dx.doi.org/10.1109/ACCESS.2024.3353053}.
+
+\bibitem[Bouktif and K(2024)]{Bouktif2024Real}
+Salah Bouktif and Nimmi K.
+\newblock Real-{Time} {Detection} of {Student} {Attention} in {Online}
+  {Learning}: A {Scalable} {Solution} for {Crisis}-{Driven} {Remote}
+  {Education}.
+\newblock \emph{IEEE International Conference on Progress in Informatics and
+  Computing}, 2024.
+\newblock \doi{10.1109/PIC62406.2024.10892772}.
+
+\bibitem[Peng et~al.(2023)Peng, Kikuchi, and Ozono]{Peng2023Development}
+Yanyi Peng, Masato Kikuchi, and Tadachika Ozono.
+\newblock Development and {Experiment} of {Classroom} {Engagement} {Evaluation}
+  {Mechanism} {During} {Real}-{Time} {Online} {Courses}.
+\newblock \emph{International Conference on Artificial Intelligence in
+  Education}, 2023.
+\newblock \doi{10.1007/978-3-031-36272-9_48}.
+
+\bibitem[Lin(2024)]{Lin2024Online}
+HaoBo Lin.
+\newblock Online {Professional}-{Creative} {Fusion} {Music} {Major} {Students}'
+  {Classroom} {State} {Recognition} {Based} on the {Integration} of {DSC} and
+  {LeNet}-5 {Models}.
+\newblock \emph{Journal of Artificial Intelligence and Technology}, 2024.
+\newblock \doi{10.37965/jait.2024.0504}.
+\newblock URL \url{https://ojs.istp-press.com/jait/article/download/504/490}.
+
+\bibitem[Deshpande et~al.(2025)Deshpande, Atterkar, Gangarde, Ghadge, Golhar,
+  and Yenkikar]{Deshpande2025Development}
+Mrinmayee Deshpande, Atharva Atterkar, Dipali Gangarde, Prasad Ghadge, Vaibhav
+  Golhar, and Anuradha Yenkikar.
+\newblock Development of {Student} {Classroom} {Attention} {System} {Using}
+  {Artificial} {Intelligence} and {Electronic} {Sensors}.
+\newblock \emph{Cureus Journal of Computer Science}, 2025.
+\newblock \doi{https://doi.org/10.7759/s44389-024-02400-y}.
+\newblock URL
+  \url{https://assets.cureusjournals.com/artifacts/upload/original_article/pdf/2400/20250411-62721-wsx16b.pdf}.
+
+\bibitem[Ahmad et~al.(2022)Ahmad, Khusro, Alam, Khan, and
+  Niazi]{Ahmad2022Towards}
+Ibrar Ahmad, Shah Khusro, I.~Alam, Inayat Khan, and Badam Niazi.
+\newblock Towards a {Low}-{Cost} {Teacher} {Orchestration} {Using} {Ubiquitous}
+  {Computing} {Devices} for {Detecting} {Student}\textquoteright{}s
+  {Engagement}.
+\newblock \emph{Wireless Communications and Mobile Computing}, 2022.
+\newblock \doi{10.1155/2022/7979766}.
+\newblock URL
+  \url{https://downloads.hindawi.com/journals/wcmc/2022/7979766.pdf}.
+
+\bibitem[Li et~al.(2024)Li, Weng, Li, and Zhang]{Li2024Multimodal}
+Chuangqi Li, Xinying Weng, Yifan Li, and Tianxin Zhang.
+\newblock Multimodal {Learning} {Engagement} {Assessment} {System}: An
+  {Innovative} {Approach} to {Optimizing} {Learning} {Engagement}.
+\newblock \emph{International Journal of Human-Computer Interaction}, 2024.
+\newblock \doi{10.1080/10447318.2024.2338616}.
+
+\bibitem[Su et~al.(2021)Su, Cheng, Chang, and Hsieh]{Su2021Video}
+Mu-Chun Su, Chun-ting Cheng, Ming-Ching Chang, and Yi-Zeng Hsieh.
+\newblock A {Video} {Analytic} {In}-{Class} {Student} {Concentration}
+  {Monitoring} {System}.
+\newblock \emph{IEEE transactions on consumer electronics}, 2021.
+\newblock \doi{10.1109/tce.2021.3126877}.
+
+\bibitem[Yurdakul et~al.(2022)Yurdakul, Ergun, Yildiz, Akbugday, Akan, Sokucu,
+  and Pehlivan]{Yurdakul2022Realtime}
+Eda Yurdakul, Efe Ergun, Can Yildiz, Burak Akbugday, A.~Akan, Taha Sokucu, and
+  Sude Pehlivan.
+\newblock Realtime {Determination} of {Mood} in {Classroom} {Environment}.
+\newblock \emph{Medical Technologies National Conference}, 2022.
+\newblock \doi{10.1109/TIPTEKNO56568.2022.9960239}.
+
+\bibitem[Das et~al.(2022)Das, Chakraborty, and Mitra]{Das2022I}
+Snigdha Das, Sandip Chakraborty, and Bivas Mitra.
+\newblock I {Cannot} {See} {Students} {Focusing} on {My} {Presentation}; {Are}
+  {They} {Following} {Me}? {Continuous} {Monitoring} of {Student} {Engagement}
+  through ``{Stungage}''.
+\newblock \emph{User Modeling, Adaptation, and Personalization}, 2022.
+\newblock \doi{10.1145/3503252.3531307}.
+\newblock URL \url{https://arxiv.org/pdf/2204.08193}.
+
+\bibitem[Das et~al.(2021)Das, Chakraborty, and Mitra]{Das2021Quantifying}
+Snigdha Das, Sandip Chakraborty, and Bivas Mitra.
+\newblock Quantifying {Students}\textquoteright{} {Involvement} during
+  {Virtual} {Classrooms}: A {Meeting} {Wrapper} for the {Teachers}.
+\newblock \emph{IndiaHCI}, 2021.
+\newblock \doi{10.1145/3506469.3506492}.
+
+\bibitem[Alkabbany et~al.(2023)Alkabbany, Ali, Foreman, Tretter, Hindy, and
+  Farag]{Alkabbany2023Experimental}
+Islam Alkabbany, Asem~M. Ali, Chris Foreman, Thomas Tretter, Nicholas Hindy,
+  and Aly Farag.
+\newblock An {Experimental} {Platform} for {Real}-{Time} {Students}
+  {Engagement} {Measurements} from {Video} in {STEM} {Classrooms}.
+\newblock \emph{Sensors}, 23\penalty0 (3):\penalty0 1614, feb 2 2023.
+\newblock ISSN 1424-8220.
+\newblock \doi{10.3390/s23031614}.
+\newblock URL \url{http://dx.doi.org/10.3390/s23031614}.
+
+\bibitem[Betke and Harper(2023)]{Betke2023Multimodal}
+Margrit Betke and Amelia Harper.
+\newblock Multimodal {Early} {Prediction} of {Student} {Problem} {Outcomes}
+  from {Vision} and {Interaction} {Logs} in an {Intelligent} {Math} {Tutor}.
+\newblock \emph{Bulletin of Computer and Data Sciences}, 4\penalty0
+  (2):\penalty0 30--42, dec 30 2023.
+\newblock ISSN 3072-2926.
+\newblock \doi{10.71448/bcds2342-3}.
+\newblock URL \url{http://dx.doi.org/10.71448/bcds2342-3}.
+
+\bibitem[Saleem and Aslam(2025)]{Saleem2025Multi}
+Rabeeya Saleem and Muhammad Aslam.
+\newblock A {Multi}-{Faceted} {Deep} {Learning} {Approach} for {Student}
+  {Engagement} {Insights} and {Adaptive} {Content} {Recommendations}.
+\newblock \emph{IEEE Access}, 2025.
+\newblock \doi{10.1109/ACCESS.2025.3561459}.
+
+\bibitem[Gupta et~al.(2023{\natexlab{a}})Gupta, Kumar, and
+  Tekchandani]{Gupta2023multimodal}
+Swadha Gupta, Parteek Kumar, and Rajkumar Tekchandani.
+\newblock A multimodal facial cues based engagement detection system in
+  e-learning context using deep learning approach.
+\newblock \emph{Multimedia Tools and Applications}, 82\penalty0 (18):\penalty0
+  28589--28615, feb 10 2023{\natexlab{a}}.
+\newblock ISSN 1380-7501.
+\newblock \doi{10.1007/s11042-023-14392-3}.
+\newblock URL \url{http://dx.doi.org/10.1007/s11042-023-14392-3}.
+
+\bibitem[Gupta et~al.(2023{\natexlab{b}})Gupta, Kumar, and
+  Tekchandani]{Gupta2023optimized}
+Swadha Gupta, Parteek Kumar, and Rajkumar Tekchandani.
+\newblock An optimized deep convolutional neural network for adaptive learning
+  using feature fusion in multimodal data.
+\newblock \emph{Decision Analytics Journal}, 2023{\natexlab{b}}.
+\newblock \doi{10.1016/j.dajour.2023.100277}.
+\newblock URL \url{https://doi.org/10.1016/j.dajour.2023.100277}.
+
+\bibitem[S{\" u}mer et~al.(2023)S{\" u}mer, Goldberg, D\textquoteright{}Mello,
+  Gerjets, Trautwein, and Kasneci]{Sumer2023Multimodal}
+{\" O}mer S{\" u}mer, Patricia Goldberg, Sidney D\textquoteright{}Mello, Peter
+  Gerjets, Ulrich Trautwein, and Enkelejda Kasneci.
+\newblock Multimodal {Engagement} {Analysis} {From} {Facial} {Videos} in the
+  {Classroom}.
+\newblock \emph{IEEE Transactions on Affective Computing}, 14\penalty0
+  (2):\penalty0 1012--1027, apr 1 2023.
+\newblock ISSN 1949-3045.
+\newblock \doi{10.1109/taffc.2021.3127692}.
+\newblock URL \url{http://dx.doi.org/10.1109/TAFFC.2021.3127692}.
+
+\bibitem[Aly{\" u}z et~al.(2016)Aly{\" u}z, Okur, Oktay, Genc, Aslan, Mete,
+  Stanhill, Arnrich, and Esme]{Alyuz2016Towards}
+Nese Aly{\" u}z, Eda Okur, Ece Oktay, Ergin~Utku Genc, Sinem Aslan, Sinem~Emine
+  Mete, David Stanhill, B.~Arnrich, and Asli~Arslan Esme.
+\newblock Towards an {Emotional} {Engagement} {Model}: Can {Affective} {States}
+  of a {Learner} be {Automatically} {Detected} in a 1: 1 {Learning} {Scenario}?
+\newblock \emph{User Modeling, Adaptation, and Personalization}, 2016.
+
+\bibitem[Alyuz et~al.(2017)Alyuz, Okur, Genc, Aslan, Tanriover, and
+  Esme]{Alyuz2017unobtrusive}
+Nese Alyuz, Eda Okur, Utku Genc, Sinem Aslan, Cagri Tanriover, and Asli~Arslan
+  Esme.
+\newblock An unobtrusive and multimodal approach for behavioral engagement
+  detection of students.
+\newblock In \emph{Proceedings of the 1st {ACM} {SIGCHI} {International}
+  {Workshop} on {Multimodal} {Interaction} for {Education}}, pages 26--32. ACM,
+  nov 13 2017.
+\newblock \doi{10.1145/3139513.3139521}.
+\newblock URL \url{http://dx.doi.org/10.1145/3139513.3139521}.
+
+\bibitem[Altuwairqi et~al.(2021)Altuwairqi, Jarraya, Allinjawi, and
+  Hammami]{Altuwairqi2021Student}
+Khawlah Altuwairqi, Salma~Kammoun Jarraya, A.~Allinjawi, and Mohamed Hammami.
+\newblock Student behavior analysis to measure engagement levels in online
+  learning environments.
+\newblock \emph{Signal, Image and Video Processing}, 2021.
+\newblock \doi{10.1007/s11760-021-01869-7}.
+\newblock URL
+  \url{https://link.springer.com/content/pdf/10.1007/s11760-021-01869-7.pdf}.
+
+\bibitem[Psaltis et~al.(2018)Psaltis, Apostolakis, Dimitropoulos, and
+  Daras]{Psaltis2018Multimodal}
+Athanasios Psaltis, Konstantinos~C. Apostolakis, Kosmas Dimitropoulos, and
+  Petros Daras.
+\newblock Multimodal {Student} {Engagement} {Recognition} in {Prosocial}
+  {Games}.
+\newblock \emph{IEEE Transactions on Games}, 10\penalty0 (3):\penalty0
+  292--303, 9 2018.
+\newblock ISSN 2475-1502.
+\newblock \doi{10.1109/tciaig.2017.2743341}.
+\newblock URL \url{http://dx.doi.org/10.1109/TCIAIG.2017.2743341}.
+
+\bibitem[Gao et~al.(2020)Gao, Shao, Rahaman, and Salim]{Gao2020n}
+Nan Gao, Wei Shao, M.~Rahaman, and F.~Salim.
+\newblock n-{Gage}.
+\newblock \emph{Proceedings of the ACM on Interactive Mobile Wearable and
+  Ubiquitous Technologies}, 2020.
+\newblock \doi{10.1145/3411813}.
+
+\bibitem[Sandhu et~al.(2017)Sandhu, Wai, and Ho]{Sandhu2017Evaluation}
+Vedant Sandhu, Aung Aung~Phyo Wai, and C.~Y. Ho.
+\newblock Evaluation of learning performance by quantifying user's engagement
+  investigation through low-cost multi-modal sensors.
+\newblock \emph{International Conference on Orange Technologies}, 2017.
+\newblock \doi{10.1109/ICOT.2017.8336117}.
+
+\bibitem[Taheri et~al.(2020)Taheri, Brown, and Sherkat]{Taheri2020Modeling}
+Mohammad Taheri, David~J. Brown, and N.~Sherkat.
+\newblock Modeling {Engagement} with {Multimodal} {Multisensor} {Data}: The
+  {Continuous} {Performance} {Test} as an {Objective} {Tool} to {Track} {Flow}.
+\newblock \emph{World Academy of Science, Engineering and Technology,
+  International Journal of Computer and Information Engineering}, 2020.
+
+\bibitem[Carroll et~al.(2020)Carroll, Ruble, Dranias, Rebensky, Chaparro,
+  Chiang, and Winslow]{Carroll2020Automatic}
+M.~Carroll, Mitchell~D Ruble, Mark~R Dranias, Summer Rebensky, Maria Chaparro,
+  J.~Chiang, and Brent~D. Winslow.
+\newblock Automatic {Detection} of {Learner} {Engagement} {Using} {Machine}
+  {Learning} and {Wearable} {Sensors}.
+\newblock \emph{Journal of Behavioral and Brain Science}, 2020.
+\newblock \doi{10.4236/jbbs.2020.103010}.
+\newblock URL
+  \url{http://www.scirp.org/journal/PaperDownload.aspx?paperID=99222}.
+
+\bibitem[Carolis et~al.(2019)Carolis, D\textquoteright{}Errico, Macchiarulo,
+  and Palestra]{Carolis2019Engaged}
+B.~D. Carolis, Francesca D\textquoteright{}Errico, Nicola Macchiarulo, and
+  Giuseppe Palestra.
+\newblock ``{Engaged} {Faces}'': Measuring and {Monitoring} {Student}
+  {Engagement} from {Face} and {Gaze} {Behavior}.
+\newblock \emph{International Conference on Wirtschaftsinformatik}, 2019.
+\newblock \doi{10.1145/3358695.3361748}.
+
+\bibitem[U{\c c}ar and {\" O}zdemir(2022)]{Ucar2022Recognizing}
+Mustafa U{\c c}ar and Ersin {\" O}zdemir.
+\newblock Recognizing {Students} and {Detecting} {Student} {Engagement} with
+  {Real}-{Time} {Image} {Processing}.
+\newblock \emph{Electronics}, 2022.
+\newblock \doi{10.3390/electronics11091500}.
+\newblock URL
+  \url{https://www.mdpi.com/2079-9292/11/9/1500/pdf?version=1651911660}.
+
+\bibitem[Aslan et~al.(2019)Aslan, Aly{\" u}z, Tanriover, Mete, Okur,
+  D\textquoteright{}Mello, and Esme]{Aslan2019Investigating}
+Sinem Aslan, Nese Aly{\" u}z, Cagri Tanriover, Sinem~Emine Mete, Eda Okur,
+  S.~D\textquoteright{}Mello, and Asli~Arslan Esme.
+\newblock Investigating the {Impact} of a {Real}-time, {Multimodal} {Student}
+  {Engagement} {Analytics} {Technology} in {Authentic} {Classrooms}.
+\newblock \emph{International Conference on Human Factors in Computing
+  Systems}, 2019.
+\newblock \doi{10.1145/3290605.3300534}.
+
+\bibitem[Yue et~al.(2019)Yue, Tian, Chao, Shah, Li, Chen, and
+  Zheng]{Yue2019Recognizing}
+Jia Yue, Feng Tian, Kuo-Min Chao, N.~Shah, Longzhuang Li, Yuanchun Chen, and
+  Q.~Zheng.
+\newblock Recognizing {Multidimensional} {Engagement} of {E}-{Learners} {Based}
+  on {Multi}-{Channel} {Data} in {E}-{Learning} {Environment}.
+\newblock \emph{IEEE Access}, 2019.
+\newblock \doi{10.1109/ACCESS.2019.2947091}.
+
+\bibitem[Lu et~al.(2019)Lu, Zhang, Li, Chen, and Zhuang]{Lu2019Harnessing}
+Yu~Lu, Jingjing Zhang, Baoping Li, Penghe Chen, and Zijun Zhuang.
+\newblock Harnessing {Commodity} {Wearable} {Devices} to {Capture} {Learner}
+  {Engagement}.
+\newblock \emph{IEEE Access}, 7:\penalty0 15749--15757, 2019.
+\newblock ISSN 2169-3536.
+\newblock \doi{10.1109/access.2019.2895874}.
+\newblock URL \url{http://dx.doi.org/10.1109/ACCESS.2019.2895874}.
+
+\bibitem[Yu et~al.(2021)Yu, Gupta, Lee, Arroyo, Betke, Allesio, Murray, Magee,
+  and Woolf]{Yu2021Measuring}
+Haopeng Yu, Ankit Gupta, William Lee, I.~Arroyo, Margrit Betke, Danielle
+  Allesio, T.~Murray, John~J. Magee, and B.~Woolf.
+\newblock Measuring and {Integrating} {Facial} {Expressions} and {Head} {Pose}
+  as {Indicators} of {Engagement} and {Affect} in {Tutoring} {Systems}.
+\newblock \emph{Interacci{\' o}n}, 2021.
+\newblock \doi{10.1007/978-3-030-77873-6_16}.
+
+\bibitem[Sharma et~al.(2022)Sharma, Joshi, Gautam, Filipe, and
+  Reis]{Sharma2019Student}
+Prabin Sharma, Shubham Joshi, Subash Gautam, V.~Filipe, and M.~Reis.
+\newblock Student {Engagement} {Detection} {Using} {Emotion} {Analysis}, {Eye}
+  {Tracking} and {Head} {Movement} with {Machine} {Learning}.
+\newblock \emph{TECH-EDU}, 2022.
+\newblock \doi{10.1007/978-3-031-22918-3_5}.
+\newblock URL \url{https://arxiv.org/pdf/1909.12913}.
+
+\end{thebibliography}

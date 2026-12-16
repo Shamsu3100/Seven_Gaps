@@ -1,0 +1,695 @@
+
+
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[margin=1in]{geometry}
+\usepackage{setspace}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{longtable}
+\usepackage{multirow}
+\usepackage{tabularx}
+\usepackage{pdflscape}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[colorlinks=true,citecolor=blue,linkcolor=blue]{hyperref}
+\usepackage{xcolor}
+\usepackage{caption}
+
+\definecolor{myblue}{HTML}{2E6DA4}
+\definecolor{lightblue}{HTML}{D6E8F7}
+\definecolor{lightgray}{HTML}{F5F5F5}
+
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{C}[1]{>{\centering\arraybackslash}p{#1}}
+
+\captionsetup{font=small,labelfont=bf}
+\onehalfspacing
+
+\begin{document}
+
+\begin{center}
+  {\large\bfseries Supplementary Materials}\\[6pt]
+  Seven Gaps, Seven Requirements: A Systematic Review of Multimodal\\
+  Engagement Detection for Classroom Deployment\\[4pt]
+  Shamsuddeen Adamu, Ismail S.~N.~Almuniri, Hitham Alhussian,\\
+  Said J.~Abdulkadir, Ahmed I.~Alzahrani, Sallam O.~F.~Khairy,\\
+  ALWaleed S.~Alabri, Surajo Yusuf\\[4pt]
+  \rule{0.6\textwidth}{0.4pt}
+\end{center}
+
+\medskip
+\noindent
+This document contains five supplementary items:
+\begin{itemize}\setlength\itemsep{2pt}
+  \item \textbf{S1} --- Full data extraction table (68~studies, 11 of 12~fields)
+  \item \textbf{S2} --- Dataset characteristics catalogue
+  \item \textbf{S3} --- Quality appraisal scores (six-criterion rubric)
+  \item \textbf{S4} --- PRISMA~2020 checklist
+  \item \textbf{S5} --- Full search strings per database
+\end{itemize}
+
+\clearpage
+
+%% â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+\section*{Supplementary Table S1: Full Data Extraction Table}
+\label{sec:s1}
+
+\noindent
+The table below provides per-study classifications across eleven of the twelve
+extraction fields defined in the main paper (Section~3.5); the twelfth field
+(annotation method and inter-rater reliability) is reported in Supplementary
+Table~S2. Columns: (1) Study; (2)
+Year; (3) Learning context (IP = in-person, OL = online, Lab = laboratory);
+(4) Engagement target (B = behavioural, E = emotional, C = cognitive,
+Comp = composite); (5) Modalities; (6) Fusion type; (7) Temporal model;
+(8) Adaptive?; (9) Dataset/$n$; (10) Validation; (11) Accuracy (as reported);
+(12) Latency; (13) Ethics (CR = consent reported, IR = IRB approval, PM =
+privacy mechanism, BA = bias analysis, Ex = explainability).
+
+\begin{landscape}
+\small
+\renewcommand{\arraystretch}{1.15}
+\begin{longtable}{L{2.4cm}C{0.5cm}C{0.7cm}C{0.7cm}L{2.1cm}L{1.9cm}L{1.8cm}C{0.8cm}L{1.8cm}L{1.5cm}L{1.9cm}L{1.2cm}L{1.5cm}}
+  \caption{Full data extraction across 68 included studies.}
+  \label{tab:s1_extraction} \\
+  \toprule
+  \textbf{Study} & \textbf{Yr} & \textbf{Ctx} & \textbf{Tgt} &
+  \textbf{Modalities} & \textbf{Fusion} & \textbf{Temporal} &
+  \textbf{Adp} & \textbf{Dataset/$n$} & \textbf{Valid.} &
+  \textbf{Accuracy} & \textbf{Latency} & \textbf{Ethics} \\
+  \midrule
+  \endfirsthead
+  \multicolumn{13}{c}{\small\textit{Supplementary Table S1 continued}} \\
+  \toprule
+  \textbf{Study} & \textbf{Yr} & \textbf{Ctx} & \textbf{Tgt} &
+  \textbf{Modalities} & \textbf{Fusion} & \textbf{Temporal} &
+  \textbf{Adp} & \textbf{Dataset/$n$} & \textbf{Valid.} &
+  \textbf{Accuracy} & \textbf{Latency} & \textbf{Ethics} \\
+  \midrule
+  \endhead
+  \bottomrule
+  \endfoot
+  \bottomrule
+  \endlastfoot
+
+  Wang et al.~\cite{Wang2025Classroom} & 25 & IP & Comp
+    & Video, EEG, Audio, Eye-track & Attention & Transformer & No
+    & Own; 120 & Rand & 92.4\%; F1=0.921 & 30fps & CR, IR \\
+
+  Kong et al.~\cite{Kong2025Real} & 25 & IP & Comp
+    & Face, Vocal, Physio, Interact. & Hierarchical & Transf.+GRU & Yes (calib.)
+    & Own (RCT); 271 & Stud-ind & F1$\approx$0.85 & $<$200ms & CR, IR, PM \\
+
+  Huang et al.~\cite{Huang2025LightEdu} & 25 & IP & B+E
+    & Face, Pose, Environ. & Attention & Cross-attn & No
+    & Own; 268 & Rand & 92.4\%; F1=0.914 & 42.8ms & CR, IR \\
+
+  Feng et al.~\cite{Feng2025Deep} & 25 & IP & Comp
+    & Face, Audio, Interact. & Attention & Bi-LSTM & No
+    & Own; 45 & Rand & 96.21\%; F1=0.981 & NR & CR \\
+
+  Mishra et al.~\cite{Mishra2025Understanding} & 25 & OL & E
+    & Face, Keystr., Mouse & Intermediate & CNN+LSTM & No
+    & Own; 150 & Rand & 89.3\% & NR & IR \\
+
+  Zheng et al.~\cite{Zheng2025Real} & 25 & IP & B
+    & Pose, Face & Attention & ST-GCN & No
+    & Own; NR & Rand & 94.2\%; FAR=4.1\% & 15fps & CR, IR, PM \\
+
+  Xu et al.~\cite{Xu2025IoT} & 25 & IP & B+E
+    & Face, IoT sensors & Attention & Transformer & No
+    & Own; NR & Rand & NR & 10ms & PM \\
+
+  Liu et al.~\cite{Liu2025Research} & 25 & IP & Comp
+    & Speech, Image, Text & Attention & Attention & No
+    & Own; NR & Rand & 92.5\% & 0.8s & PM \\
+
+  He et al.~\cite{He2026Multimodal} & 26 & IP & Comp
+    & Face, EEG, Eye-gaze & Intermediate & LSTM & No
+    & Own; 48 & Rand & 90.2\% & NR & CR, IR \\
+
+  Fang et al.~\cite{Fang2026Multimodal} & 26 & OL & E
+    & Face (CNN), Text (BERT) & Late & None & No
+    & Own; 120 & Rand & F1=0.87 (text) & NR & CR \\
+
+  Xie et al.~\cite{Xie2026Multimodal} & 26 & OL & Comp
+    & Face, EEG, Mouse & Intermediate & GRU & No
+    & Own; 38 & Session-ind & AUC$\approx$0.79 & NR & CR, IR \\
+
+  Zedan et al.~\cite{Zedan2026Detecting} & 26 & IP & B
+    & Face, Pose & Intermediate & CNN & No
+    & Own; 92 & Rand & 92\% (occl.) & NR & CR \\
+
+  Stidi \& Nasser~\cite{Stidi2025Multi} & 25 & IP & B+E
+    & Face, Pose, Gaze & Intermediate & CNN & No
+    & Own; 55 & Rand & 88\%; AUC=0.91 & NR & NR \\
+
+  Begum \& Priya~\cite{Begum2025Adaptive} & 25 & OL & Comp
+    & Face, EEG, Interact. & Gated & None & Yes (RL)
+    & Own; NR & Rand & 91.3\%; F1=0.887 & NR & CR \\
+
+  Xie et al.~\cite{Xie2025MSC} & 25 & OL & E
+    & Face, Text & Attention & Transformer & Yes (miss.)
+    & DAiSEE; 112 & Stud-ind & 82.4\% & 609ms/fr & IR \\
+
+  Yang et al.~\cite{Yang2025Research} & 25 & IP & B
+    & Face, Pose & Late & CNN & No
+    & Own; 80 & Rand & 93.1\% & 120ms E2E; 30fps & CR \\
+
+  Hui et al.~\cite{Hui2025Behavior} & 25 & IP & B
+    & Face, Pose, Gaze & Intermediate & Transformer & No
+    & Own; 140 & Rand & 91.8\% & NR & NR \\
+
+  Jiang \& Liu~\cite{Jiang2025Analysis} & 25 & IP & Comp
+    & Face, Environ., Interact. & Intermediate & Attention & No
+    & Own; 68 & Rand & 89.5\% & NR & CR, IR \\
+
+  Zhang et al.~\cite{Zhang2025Are} & 25 & OL & E
+    & Face, Mouse, Audio & Late & None & No
+    & Own; 90 & Rand & 87.6\% & NR & CR \\
+
+  Zhang et al.~\cite{Zhang2025Student} & 25 & OL & Comp
+    & Face, LMS logs & Late & LSTM & No
+    & Own; 115 & Rand & 88.4\% & NR & CR \\
+
+  Deekshitha et al.~\cite{Deekshitha2025AI} & 25 & OL & E
+    & Face, Audio & Intermediate & CNN+GRU & No
+    & Own; 62 & Rand & 90.1\% & 180ms (edge) & PM \\
+
+  Hu et al.~\cite{Hu2025Facial} & 25 & IP & E
+    & Face, EEG & Late & Transformer & No
+    & Own; 40 & Rand & 85.7\% & NR & CR, IR \\
+
+  Soy et al.~\cite{Soy2025Big} & 25 & OL & B
+    & LMS logs, Interact. & Late & None & No
+    & Own; 523 & Rand & 84.3\% & NR & CR \\
+
+  Yu et al.~\cite{Yu2025Enhancing} & 26 & IP & B+E
+    & Face, Pose & Intermediate & Transformer & No
+    & Own; 88 & Rand & 92.7\% & NR & CR, IR, PM \\
+
+  Kandasamy et al.~\cite{K2025Smart} & 25 & IP & B
+    & Face, Gaze & Late & None & No
+    & Own; 45 & Rand & 88.9\% & NR & CR \\
+
+  Singh et al.~\cite{Singh2025MMSADA} & 25 & OL & E
+    & Face, Audio, Text & Intermediate & BiLSTM & No
+    & MMSADA; 102 & Cross-dataset & 86.2\%; F1=0.854 & NR & CR \\
+
+  Shadaksharappa et al.~\cite{B2025Student} & 25 & IP & B
+    & Face, Pose, Gaze & Intermediate & CNN & No
+    & Own; 75 & Rand & 91.2\% & NR & PM \\
+
+  Mutharasi et al.~\cite{Dr2024Multimodal} & 24 & IP & Comp
+    & Face, EEG, Physio & Intermediate & LSTM & No
+    & Own; 52 & Rand & 88.5\% & NR & CR, IR \\
+
+  Matsuura et al.~\cite{Matsuura2025Student} & 25 & IP & B+C
+    & Face, EEG, Interact. & Intermediate & Attention & No
+    & Own; 28 & Rand & 83.6\% & NR & CR, IR \\
+
+  Goh et al.~\cite{Goh2025Classroom} & 25 & IP & B
+    & Face, Pose & Late & CNN & No
+    & Own; 60 & Rand & 90.7\% & 32fps & CR, PM \\
+
+  Zhao et al.~\cite{Zhao2025Ideological} & 25 & IP & B+E
+    & Face, Pose & Late & None & No
+    & Own; 90 & Rand & 87.9\% & NR & CR \\
+
+  Liu et al.~\cite{Liu2025Classroom} & 25 & IP & Comp
+    & Face, EEG, Audio & Attention & Transformer & No
+    & Own; 48 & Session-ind & 87.1\% & NR & CR, IR \\
+
+  Sivasangari et al.~\cite{V2025Multimodal} & 25 & IP & B+E
+    & Face, Pose, Audio & Intermediate & GRU & No
+    & Own; 70 & Rand & 90.3\% & NR & CR \\
+
+  Tong et al.~\cite{Tong2025Edge} & 25 & IP & B+E
+    & Face, IoT sensors & Attention & CNN+Attn. & No
+    & Own; 128 & Rand & $>$90\% & 47ms E2E & PM \\
+
+  Ma et al.~\cite{Ma2024Construction} & 24 & IP & Comp
+    & Face, EEG, LMS & Hierarchical & LSTM & No
+    & Own; 98 & Rand & 89.4\% & NR & CR, IR \\
+
+  Mallibhat et al.~\cite{Mallibhat2024Student} & 24 & IP & C
+    & EEG, Eye-track & Late & Transformer & No
+    & Own; 34 & Rand & 84.2\% & NR & CR, IR \\
+
+  Sukumaran et al.~\cite{Sukumaran2024Multimodal} & 24 & OL & Comp
+    & Face, Audio, LMS & Late & None & No
+    & Own; 82 & Rand & 86.7\% & 20fps & CR \\
+
+  Bouktif et al.~\cite{Bouktif2024Real} & 24 & OL & B
+    & Keystr., Mouse, LMS & Late & LSTM & No
+    & Own; 118 & Rand & 85.3\% & NR & NR \\
+
+  Peng et al.~\cite{Peng2023Development} & 23 & IP & B
+    & Face, Gaze & Intermediate & CNN & No
+    & Own; 72 & Rand & 89.2\% & NR & CR \\
+
+  Lin et al.~\cite{Lin2024Online} & 24 & OL & Comp
+    & Face, Audio & Late & DSC+LeNet & No
+    & Own; NR & Rand & 94.12\%; F1=0.96 & 2.10s & NR \\
+
+  Deshpande et al.~\cite{Deshpande2025Development} & 25 & IP & C
+    & EEG, Eye-track & Late & None & No
+    & Own; 22 & Rand & 82.5\% & NR & CR, IR \\
+
+  Ahmad et al.~\cite{Ahmad2022Towards} & 22 & OL & B+E
+    & Face, Mouse & Late & CNN & No
+    & Own; 42 & Rand & 86.4\% & NR & CR \\
+
+  Li et al.~\cite{Li2024Multimodal} & 24 & OL & Comp
+    & Face, Audio, Text & Intermediate & Transformer & No
+    & Own; 95 & Rand & 91.6\% & NR & CR \\
+
+  Su et al.~\cite{Su2021Video} & 21 & OL & E
+    & Face, Body & Late & CNN & No
+    & Own; 44 & Rand & 85.8\% & NR & PM \\
+
+  Yurdakul \& Ku\c{s}~\cite{Yurdakul2022Realtime} & 22 & IP & B
+    & Face, Gaze & Late & CNN & No
+    & Own; 30 & Rand & 88.1\% & NR & CR \\
+
+  Das et al.~\cite{Das2022I} & 22 & OL & B+E
+    & Face, Audio, LMS & Intermediate & CNN+LSTM & No
+    & Stungage; 85 & Rand & 87.5\% & 18ms/fr & CR \\
+
+  Das et al.~\cite{Das2021Quantifying} & 21 & OL & E
+    & Face, Audio & Late & CNN & No
+    & Own; 55 & Rand & 84.9\% & NR & CR \\
+
+  Alkabbany et al.~\cite{Alkabbany2023Experimental} & 23 & IP & B
+    & Face, Pose & Late & CNN & No
+    & Own; 40 & Rand & 86.3\% & 10--15fps & BA \\
+
+  Betke \& Harper~\cite{Betke2023Multimodal} & 23 & OL & Comp
+    & Face, Keystr., Interact. & Late & Temporal-wt & Yes (time)
+    & ASSISTments; 180 & Rand & 85.6\% & NR & CR \\
+
+  Saleem et al.~\cite{Saleem2025Multi} & 25 & OL & Comp
+    & Face, LMS, Audio & Late & Attention & No
+    & Own; 112 & Rand & 90.8\% & NR & CR \\
+
+  Gupta et al.~\cite{Gupta2023multimodal} & 23 & IP & E
+    & Face, Pose & Early & CNN & No
+    & DAiSEE, EmotiW & Cross-dataset & 73.2\% & NR & NR \\
+
+  Gupta et al.~\cite{Gupta2023optimized} & 23 & IP & E
+    & Face, Pose & Early & CNN+Attn & No
+    & DAiSEE & Cross-dataset & 76.8\% & NR & NR \\
+
+  S\"{u}mer et al.~\cite{Sumer2023Multimodal} & 23 & IP & Comp
+    & Face, Gaze, Head & Hierarchical & GRU & Yes (calib.)
+    & Own; 128 & Stud-ind & AUC 0.62--0.72 & NR & CR, BA \\
+
+  Aly\"{u}z et al.~\cite{Alyuz2016Towards} & 16 & IP & E
+    & Face, Context & Late & None & Yes (personal.)
+    & Own; 20 & Stud-ind & 55--96\% & NR & CR \\
+
+  Aly\"{u}z et al.~\cite{Alyuz2017unobtrusive} & 17 & IP & B+E
+    & Face, Head, Context & Late & None & No
+    & Own; HS & Stud-ind & F1 0.74--0.89 & NR & CR \\
+
+Altuwairqi et al.~\cite{Altuwairqi2021Student} & 21 & OL & B+E
+& Face, Keystr., Mouse & Intermediate & None & No
+& Own; 110 & Rand & 95.23\%; MSE=0.04 & NR & CR \\
+
+  Psaltis et al.~\cite{Psaltis2018Multimodal} & 18 & IP & E
+    & Face, Gaze & Intermediate & CNN & No
+    & Own; 28 & Rand & 83.4\% & NR & CR \\
+
+  Gao et al.~\cite{Gao2020n} & 20 & IP & Comp
+    & EDA, HR, BVP, Temp, Accel. & Late & None & No
+    & Own; 29 & Rand & MAE=0.788 & NR & CR, IR \\
+
+  Sandhu et al.~\cite{Sandhu2017Evaluation} & 17 & IP & C
+    & EEG, Eye-gaze, HRV/PPG, GSR & Late & None & No
+    & Own; 30 & Rand & 81.3\% & NR & CR, IR \\
+
+  Taheri et al.~\cite{Taheri2020Modeling} & 20 & IP & Comp
+    & EEG, Eye, Body, Interact. & Hierarchical & None & No
+    & Own; 40 & Rand & 88.7\% & NR & CR \\
+
+  Carroll et al.~\cite{Carroll2020Automatic} & 20 & Lab & Comp
+    & Eye-track, Physio & Late & None & No
+    & Own; 45 & Rand & 81--85\% & NR & CR, IR \\
+
+  Carolis et al.~\cite{Carolis2019Engaged} & 19 & Lab & E
+    & Face, EDA, Gaze & Late & None & No
+    & Own; 20 & Rand & 80.5\% & NR & CR \\
+
+  Ucar \& Ozdemir~\cite{Ucar2022Recognizing} & 22 & OL & E
+    & Face, Audio & Late & CNN & No
+    & Own; 32 & Rand & Fleiss $\kappa$=0.85 & NR & CR \\
+
+  Aslan et al.~\cite{Aslan2019Investigating} & 19 & Lab & Comp
+    & Face, Gaze, EDA & Intermediate & None & No
+    & Own; 28 & Rand & 83.1\% & NR & CR, IR \\
+
+  Yue et al.~\cite{Yue2019Recognizing} & 19 & OL & B
+    & Keystr., Mouse & Late & LSTM & No
+    & Own; 65 & Rand & 84.7\% & $<$60ms; 15fps & NR \\
+
+  Lu et al.~\cite{Lu2019Harnessing} & 19 & OL & B
+    & LMS logs, Interact. & Late & None & No
+    & Own; 210 & Rand & 79.3\% & NR & CR \\
+
+  Yu \& Wang~\cite{Yu2021Measuring} & 21 & IP & B
+    & Face, Gaze, Head & Intermediate & CNN & No
+    & Own; 48 & Rand & 85.1\% & NR & CR \\
+
+  Sharma et al.~\cite{Sharma2019Student} & 22 & IP & B+E
+    & Face, Pose & Late & CNN & No
+    & Own; 36 & Rand & 83.6\% & NR & NR \\
+
+\end{longtable}
+\end{landscape}
+
+\medskip\noindent\footnotesize
+Abbreviations: IP~=~in-person; OL~=~online; Lab~=~laboratory; B~=~behavioural;
+E~=~emotional; C~=~cognitive; Comp~=~composite; KD~=~knowledge distillation;
+Rand~=~random split; Stud-ind~=~student-independent; NR~=~not reported;
+CR~=~consent reported; IR~=~IRB approval; PM~=~privacy mechanism;
+BA~=~bias analysis; HS~=~high school (exact $n$ not reported).
+
+\clearpage
+
+%% â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+\section*{Supplementary Table S2: Dataset Characteristics}
+\label{sec:s2}
+%% â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+
+\renewcommand{\arraystretch}{1.2}
+\small
+\begin{longtable}{L{2.2cm}L{1.5cm}C{0.9cm}L{1.8cm}L{1.6cm}L{1.5cm}C{1.2cm}L{1.7cm}}
+  \caption{Characteristics of the primary datasets used in the 68 included studies.
+           Rows represent distinct datasets or study-specific corpora; studies sharing
+           the same public benchmark are grouped under that benchmark name.}
+  \label{tab:s2_datasets} \\
+  \toprule
+  \textbf{Dataset / Study} & \textbf{Setting} & \textbf{$n$} &
+  \textbf{Modalities} & \textbf{Annotation} & \textbf{Inter-rater} &
+  \textbf{Class balance} & \textbf{Sync.\ described} \\
+  \midrule
+  \endfirsthead
+  \toprule
+  \textbf{Dataset / Study} & \textbf{Setting} & \textbf{$n$} &
+  \textbf{Modalities} & \textbf{Annotation} & \textbf{Inter-rater} &
+  \textbf{Class balance} & \textbf{Sync.\ described} \\
+  \midrule
+  \endhead
+  \bottomrule
+  \endfoot
+  \bottomrule
+  \endlastfoot
+
+  DAiSEE (public) & OL (MOOC) & 9068 clips & Face (video) & Crowdsourced & NR & Imbalanced & Yes \\
+  EmotiW (public) & Various & $>$1000 & Face, Audio & Expert & NR & Balanced (by design) & Partial \\
+  ASSISTments (public) & OL & $>$10000 sessions & LMS logs & Automated & N/A & Imbalanced & N/A \\
+  S\"{u}mer et al.\ \cite{Sumer2023Multimodal} & IP secondary & 128 & Face, Gaze, Head & Observer (ICC=0.77) & 0.77 (ICC) & NR & Yes \\
+  Aly\"{u}z et al.\ \cite{Alyuz2016Towards} & IP lab & 20 & Face, Context & Self-report + observer (4+2, then 3+2) & 0.4 adapted 3+2 (0.2 original 4+2; Krippendorff) & Balanced & Yes \\
+  Wang et al.\ \cite{Wang2025Classroom} & IP university & 120 & Video, EEG, Audio, Eye & Observer + self & NR & NR & Yes \\
+  Hu et al.\ \cite{Hu2025Facial} & IP & 40 & Face, EEG & Observer (15~s segments) & 0.931 (Cohen) & NR & NR \\
+  Kong et al.\ \cite{Kong2025Real} & Hybrid RCT & 271 & Face, Vocal, Physio, Interact. & Observer + learning outcomes & NR & NR & Yes \\
+  Huang et al.\ \cite{Huang2025LightEdu} & IP K-12 & 268 & Face, Pose, Environ. & Observer annotation & NR & NR & Yes \\
+  Gao et al.\ \cite{Gao2020n} & IP K-12 & 29 & EDA, HR, BVP, Temp, Accel. & Self-report (continuous) & N/A & Continuous & Yes \\
+  Altuwairqi et al.\ \cite{Altuwairqi2021Student} & OL & 110 & Face, Keystr., Mouse & Self-report & N/A & Balanced & Partial \\
+  Alkabbany et al.\ \cite{Alkabbany2023Experimental} & IP STEM & 40 & Face, Pose & Observer & NR & NR & Yes \\
+  Betke \& Harper~\cite{Betke2023Multimodal} & OL tutoring & 180 & Face, Keystr., Interact. & LMS automated & N/A & Imbalanced & Yes \\
+  Carroll et al.\ \cite{Carroll2020Automatic} & Lab & 45 & Eye-track, Physio & Self-report + observer & NR & Balanced & Yes \\
+  Taheri et al.\ \cite{Taheri2020Modeling} & IP lab & 40 & EEG, Eye, Body, Interact. & Expert observer & NR & NR & Yes \\
+  Ucar \& Ozdemir~\cite{Ucar2022Recognizing} & OL & 32 & Face, Audio & Expert ($\kappa$=0.85) & 0.85 (Fleiss) & NR & Partial \\
+  Fang et al.\ \cite{Fang2026Multimodal} & OL & 120 & Face, Text & Expert ($\kappa$=0.91) & 0.91 (Cohen) & NR & Partial \\
+  Soy et al.\ \cite{Soy2025Big} & OL & 523 & LMS logs, Interact. & LMS automated & N/A & Imbalanced & N/A \\
+  Sandhu et al.\ \cite{Sandhu2017Evaluation} & IP lab & 30 & EEG & Observer & NR & Balanced & Yes \\
+
+\end{longtable}
+
+\clearpage
+
+%% â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+\section*{Supplementary Table S3: Quality Appraisal Scores}
+\label{sec:s3}
+%% â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+
+\noindent
+Each study was scored on six binary criteria: (Q1)~dataset clarity (size,
+setting, and provenance described); (Q2)~inter-rater reliability reported;
+(Q3)~validation protocol stated and independent test data used; (Q4)~latency
+measured under deployment conditions; (Q5)~ethics addressed; (Q6)~unimodal or
+prior baseline included. Score range: 0--6. High quality: 5--6; moderate: 3--4;
+low: 0--2.
+
+\renewcommand{\arraystretch}{1.2}
+\small
+\begin{longtable}{L{3.2cm}C{0.8cm}C{0.8cm}C{0.8cm}C{0.8cm}C{0.8cm}C{0.8cm}C{0.8cm}L{1.4cm}}
+  \caption{Quality appraisal scores for the 68 included studies.
+           1 = criterion met; 0 = criterion not met or not reported.}
+  \label{tab:s3_quality} \\
+  \toprule
+  \textbf{Study} & \textbf{Q1} & \textbf{Q2} & \textbf{Q3} & \textbf{Q4} &
+  \textbf{Q5} & \textbf{Q6} & \textbf{Total} & \textbf{Rating} \\
+  \midrule
+  \endfirsthead
+  \toprule
+  \textbf{Study} & \textbf{Q1} & \textbf{Q2} & \textbf{Q3} & \textbf{Q4} &
+  \textbf{Q5} & \textbf{Q6} & \textbf{Total} & \textbf{Rating} \\
+  \midrule
+  \endhead
+  \bottomrule
+  \endfoot
+  \bottomrule
+  \endlastfoot
+
+  Wang et al.~\cite{Wang2025Classroom} & 1 & 1 & 1 & 1 & 1 & 1 & 6 & High \\
+  Kong et al.~\cite{Kong2025Real} & 1 & 0 & 1 & 1 & 1 & 1 & 5 & High \\
+  Huang et al.~\cite{Huang2025LightEdu} & 1 & 0 & 1 & 1 & 1 & 1 & 5 & High \\
+  Feng et al.~\cite{Feng2025Deep} & 1 & 0 & 1 & 0 & 1 & 1 & 4 & Moderate \\
+  Mishra et al.~\cite{Mishra2025Understanding} & 1 & 0 & 1 & 0 & 1 & 1 & 4 & Moderate \\
+  Zheng et al.~\cite{Zheng2025Real} & 1 & 1 & 1 & 1 & 1 & 1 & 6 & High \\
+  Xu et al.~\cite{Xu2025IoT} & 1 & 0 & 1 & 0 & 1 & 1 & 4 & Moderate \\
+  Liu et al.~\cite{Liu2025Research} & 1 & 0 & 1 & 0 & 1 & 1 & 4 & Moderate \\
+  He et al.~\cite{He2026Multimodal} & 1 & 0 & 1 & 0 & 1 & 1 & 4 & Moderate \\
+  Fang et al.~\cite{Fang2026Multimodal} & 1 & 1 & 1 & 0 & 1 & 1 & 5 & High \\
+  Xie et al.~\cite{Xie2026Multimodal} & 1 & 0 & 1 & 0 & 1 & 1 & 4 & Moderate \\
+  Zedan et al.~\cite{Zedan2026Detecting} & 1 & 0 & 1 & 0 & 1 & 0 & 3 & Moderate \\
+  Stidi \& Nasser~\cite{Stidi2025Multi} & 1 & 0 & 1 & 0 & 0 & 1 & 3 & Moderate \\
+  Begum \& Priya~\cite{Begum2025Adaptive} & 1 & 0 & 1 & 0 & 1 & 1 & 4 & Moderate \\
+  Xie et al.~\cite{Xie2025MSC} & 1 & 0 & 1 & 0 & 1 & 1 & 4 & Moderate \\
+  Yang et al.~\cite{Yang2025Research} & 1 & 0 & 1 & 1 & 1 & 0 & 4 & Moderate \\
+  Hui et al.~\cite{Hui2025Behavior} & 1 & 0 & 1 & 0 & 0 & 0 & 2 & Low \\
+  Jiang \& Liu~\cite{Jiang2025Analysis} & 1 & 0 & 1 & 0 & 1 & 1 & 4 & Moderate \\
+  Zhang et al.~\cite{Zhang2025Are} & 1 & 0 & 1 & 0 & 1 & 0 & 3 & Moderate \\
+  Zhang et al.~\cite{Zhang2025Student} & 1 & 0 & 1 & 0 & 1 & 0 & 3 & Moderate \\
+  Deekshitha et al.~\cite{Deekshitha2025AI} & 1 & 0 & 1 & 1 & 1 & 1 & 5 & High \\
+  Hu et al.~\cite{Hu2025Facial} & 1 & 1 & 1 & 0 & 1 & 1 & 5 & High \\
+  Soy et al.~\cite{Soy2025Big} & 1 & 0 & 1 & 0 & 1 & 0 & 3 & Moderate \\
+  Yu et al.~\cite{Yu2025Enhancing} & 1 & 0 & 1 & 0 & 1 & 1 & 4 & Moderate \\
+  Kandasamy et al.~\cite{K2025Smart} & 1 & 0 & 1 & 0 & 1 & 0 & 3 & Moderate \\
+  Singh et al.~\cite{Singh2025MMSADA} & 1 & 0 & 1 & 0 & 1 & 1 & 4 & Moderate \\
+  Shadaksharappa et al.~\cite{B2025Student} & 1 & 0 & 1 & 0 & 1 & 0 & 3 & Moderate \\
+  Mutharasi et al.~\cite{Dr2024Multimodal} & 1 & 0 & 1 & 0 & 1 & 1 & 4 & Moderate \\
+  Matsuura et al.~\cite{Matsuura2025Student} & 1 & 0 & 1 & 0 & 1 & 1 & 4 & Moderate \\
+  Goh et al.~\cite{Goh2025Classroom} & 1 & 0 & 1 & 1 & 1 & 0 & 4 & Moderate \\
+  Zhao et al.~\cite{Zhao2025Ideological} & 1 & 0 & 1 & 0 & 1 & 1 & 4 & Moderate \\
+  Liu et al.~\cite{Liu2025Classroom} & 1 & 0 & 1 & 0 & 1 & 0 & 3 & Moderate \\
+  Sivasangari et al.~\cite{V2025Multimodal} & 1 & 0 & 1 & 0 & 1 & 1 & 4 & Moderate \\
+  Tong et al.~\cite{Tong2025Edge} & 1 & 0 & 1 & 1 & 1 & 1 & 5 & High \\
+  Ma et al.~\cite{Ma2024Construction} & 1 & 0 & 1 & 0 & 1 & 1 & 4 & Moderate \\
+  Mallibhat et al.~\cite{Mallibhat2024Student} & 1 & 0 & 1 & 0 & 1 & 0 & 3 & Moderate \\
+  Sukumaran et al.~\cite{Sukumaran2024Multimodal} & 1 & 0 & 1 & 0 & 1 & 1 & 4 & Moderate \\
+  Bouktif et al.~\cite{Bouktif2024Real} & 1 & 0 & 1 & 0 & 0 & 1 & 3 & Moderate \\
+  Peng et al.~\cite{Peng2023Development} & 1 & 0 & 1 & 0 & 1 & 0 & 3 & Moderate \\
+  Lin et al.~\cite{Lin2024Online} & 1 & 0 & 1 & 0 & 0 & 1 & 3 & Moderate \\
+  Deshpande et al.~\cite{Deshpande2025Development} & 1 & 0 & 1 & 0 & 1 & 0 & 3 & Moderate \\
+  Ahmad et al.~\cite{Ahmad2022Towards} & 1 & 0 & 1 & 0 & 1 & 0 & 3 & Moderate \\
+  Li et al.~\cite{Li2024Multimodal} & 1 & 0 & 1 & 0 & 1 & 1 & 4 & Moderate \\
+  Su et al.~\cite{Su2021Video} & 1 & 0 & 1 & 0 & 1 & 0 & 3 & Moderate \\
+  Yurdakul \& Ku\c{s}~\cite{Yurdakul2022Realtime} & 1 & 0 & 1 & 0 & 1 & 1 & 4 & Moderate \\
+  Das et al.~\cite{Das2022I} & 1 & 0 & 1 & 1 & 1 & 1 & 5 & High \\
+  Das et al.~\cite{Das2021Quantifying} & 1 & 0 & 1 & 0 & 1 & 0 & 3 & Moderate \\
+  Alkabbany et al.~\cite{Alkabbany2023Experimental} & 1 & 0 & 1 & 1 & 1 & 1 & 5 & High \\
+  Betke \& Harper~\cite{Betke2023Multimodal} & 1 & 0 & 1 & 0 & 1 & 1 & 4 & Moderate \\
+  Saleem et al.~\cite{Saleem2025Multi} & 1 & 0 & 1 & 0 & 1 & 1 & 4 & Moderate \\
+  Gupta et al.~\cite{Gupta2023multimodal} & 1 & 0 & 1 & 0 & 0 & 1 & 3 & Moderate \\
+  Gupta et al.~\cite{Gupta2023optimized} & 1 & 0 & 1 & 0 & 0 & 1 & 3 & Moderate \\
+  S\"{u}mer et al.~\cite{Sumer2023Multimodal} & 1 & 1 & 1 & 0 & 1 & 1 & 5 & High \\
+  Aly\"{u}z et al.~\cite{Alyuz2016Towards} & 1 & 1 & 1 & 0 & 1 & 1 & 5 & High \\
+  Aly\"{u}z et al.~\cite{Alyuz2017unobtrusive} & 1 & 1 & 1 & 0 & 1 & 1 & 5 & High \\
+  Altuwairqi et al.~\cite{Altuwairqi2021Student} & 1 & 0 & 1 & 0 & 1 & 1 & 4 & Moderate \\
+  Psaltis et al.~\cite{Psaltis2018Multimodal} & 1 & 0 & 1 & 0 & 1 & 1 & 4 & Moderate \\
+  Gao et al.~\cite{Gao2020n} & 1 & 0 & 1 & 0 & 1 & 1 & 4 & Moderate \\
+  Sandhu et al.~\cite{Sandhu2017Evaluation} & 1 & 0 & 1 & 0 & 1 & 0 & 3 & Moderate \\
+  Taheri et al.~\cite{Taheri2020Modeling} & 1 & 0 & 1 & 0 & 1 & 1 & 4 & Moderate \\
+  Carroll et al.~\cite{Carroll2020Automatic} & 1 & 0 & 1 & 0 & 1 & 1 & 4 & Moderate \\
+  Carolis et al.~\cite{Carolis2019Engaged} & 1 & 0 & 1 & 0 & 1 & 0 & 3 & Moderate \\
+  Ucar \& Ozdemir~\cite{Ucar2022Recognizing} & 1 & 1 & 1 & 0 & 1 & 0 & 4 & Moderate \\
+  Aslan et al.~\cite{Aslan2019Investigating} & 1 & 0 & 1 & 0 & 1 & 1 & 4 & Moderate \\
+  Yue et al.~\cite{Yue2019Recognizing} & 1 & 0 & 1 & 1 & 0 & 1 & 4 & Moderate \\
+  Lu et al.~\cite{Lu2019Harnessing} & 1 & 0 & 1 & 0 & 1 & 1 & 4 & Moderate \\
+  Yu \& Wang~\cite{Yu2021Measuring} & 1 & 0 & 1 & 0 & 1 & 0 & 3 & Moderate \\
+  Sharma et al.~\cite{Sharma2019Student} & 1 & 0 & 1 & 0 & 0 & 0 & 2 & Low \\
+
+\end{longtable}
+
+\clearpage
+
+%% â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+\section*{Supplementary File S4: PRISMA 2020 Checklist}
+\label{sec:s4}
+%% â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+
+\noindent
+The table below maps each PRISMA~2020 item to the corresponding section or
+page in the main manuscript. Items marked ``Supplementary'' are addressed in
+this document.
+
+\renewcommand{\arraystretch}{1.2}
+\small
+\begin{longtable}{C{0.6cm}L{5.8cm}C{2.4cm}L{3.0cm}}
+  \caption{PRISMA~2020 checklist.}
+  \label{tab:s4_prisma} \\
+  \toprule
+  \textbf{No.} & \textbf{Item} & \textbf{Location} & \textbf{Notes} \\
+  \midrule
+  \endfirsthead
+  \toprule
+  \textbf{No.} & \textbf{Item} & \textbf{Location} & \textbf{Notes} \\
+  \midrule
+  \endhead
+  \bottomrule
+  \endfoot
+  \bottomrule
+  \endlastfoot
+
+  \multicolumn{4}{l}{\textit{Title}} \\
+  1  & Identify the report as a systematic review & Title & ``Systematic Review'' in title \\[2pt]
+
+  \multicolumn{4}{l}{\textit{Abstract}} \\
+  2  & Structured summary (background, objectives, methods, results, conclusions) & Abstract & Yes (5-section structured abstract) \\[2pt]
+
+  \multicolumn{4}{l}{\textit{Introduction}} \\
+  3  & Describe the rationale for the review & \S1 & Introduction, paras.\ 1--3 \\
+  4  & State the explicit research questions & \S1.2 & RQ1--RQ5 \\[2pt]
+
+  \multicolumn{4}{l}{\textit{Methods}} \\
+  5  & Indicate whether a review protocol exists & \S3.1 & Protocol described; no registry entry \\
+  6  & Specify the eligibility criteria & \S3.2 & Inclusion/exclusion criteria \\
+  7  & Specify all information sources & \S3.3 & 7 databases + hand-search \\
+  8  & Present the full search strategy & \S3.3 & Boolean string provided \\
+  9  & Describe study selection process & \S3.4 & Two review authors; consensus \\
+  10 & Describe the data extraction process & \S3.5 & 12 fields; Supplementary S1 \\
+  11 & List and define all outcome variables & \S3.5 & 12 extraction fields \\
+  12 & Describe risk of bias assessment & \S3.7 & Six-criterion quality appraisal \\
+  13 & Describe methods for synthesis & \S4 & Narrative; quantitative frequency analysis \\
+  14 & Describe methods for heterogeneity & \S5.4 & Validation protocol subgroup comparison \\[2pt]
+
+  \multicolumn{4}{l}{\textit{Results}} \\
+  15 & Describe study selection & Fig.~1 & PRISMA flow diagram \\
+  16 & Provide study characteristics & Suppl.\ S1 & Full extraction table \\
+  17 & Present risk of bias assessment & \S4.3; Suppl.\ S3 & Quality appraisal scores \\
+  18 & Present results for each study & Tables 3--5; Figs.\ 2--6 & Per-RQ results \\
+  19 & Present synthesis results & \S4.1--4.4 & Frequency analysis; AUC not pooled (single study reported AUC) \\
+  20 & Describe certainty of evidence & \S5.6 & Limitations sub-section \\[2pt]
+
+  \multicolumn{4}{l}{\textit{Discussion}} \\
+  21 & Discuss main results & \S5.1 & Gap map table \\
+  22 & Discuss limitations & \S5.6 & Four limitations stated \\
+  23 & Discuss implications for practice & \S5.2 & Design requirements DR1--DR7 \\[2pt]
+
+  \multicolumn{4}{l}{\textit{Other}} \\
+  24 & Provide funding information & Funding section & No external funding \\
+  25 & Declare conflicts of interest & Conflict section & None declared \\
+
+\end{longtable}
+
+\clearpage
+
+%% â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+\section*{Supplementary File S5: Full Search Strings by Database}
+\label{sec:s5}
+%% â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+
+\noindent
+The table below provides the adapted search string and record count for each
+of the seven databases searched. Searches were conducted on 6 April 2026.
+Database records: 2{,}847; hand-searched records: 31; total records before
+deduplication: 2{,}878.
+
+\renewcommand{\arraystretch}{1.2}
+\small
+\begin{longtable}{L{2.4cm}C{1.0cm}L{10.8cm}}
+  \caption{Search strings and record counts by database.}
+  \label{tab:s5_search} \\
+  \toprule
+  \textbf{Database} & \textbf{$n$} & \textbf{Adapted search string} \\
+  \midrule
+  \endfirsthead
+  \toprule
+  \textbf{Database} & \textbf{$n$} & \textbf{Adapted search string} \\
+  \midrule
+  \endhead
+  \bottomrule
+  \endfoot
+  \bottomrule
+  \endlastfoot
+
+  Scopus & 680 &
+  TITLE-ABS-KEY(("student engagement" OR "learner engagement" OR "classroom
+  engagement") AND (multimodal OR "multi-modal") AND (fusion OR "cross-attention"
+  OR "hierarchical fusion") AND ("real-time" OR classroom) AND (assessment OR
+  detection OR recognition)) AND PUBYEAR $>$ 2013 AND DOCTYPE(ar OR cp) \\[4pt]
+
+  Web of Science & 420 &
+  TS=(("student engagement" OR "learner engagement") AND (multimodal OR
+  "multi-modal") AND (fusion OR "attention fusion") AND ("real-time" OR
+  classroom) AND (detection OR assessment OR recognition))
+  AND PY=(2014-2026) AND DT=(Article OR Proceedings Paper) \\[4pt]
+
+  IEEE Xplore & 580 &
+  (("student engagement" OR "learner engagement" OR "classroom engagement")
+  AND (multimodal OR "multi-modal" OR "multimodal learning analytics")
+  AND (fusion OR "hierarchical fusion" OR "cross-attention")
+  AND ("real-time" OR classroom OR "smart classroom")
+  AND (detection OR assessment OR recognition OR prediction))
+  Filters: 2014--2026; Journals and Conferences \\[4pt]
+
+  ACM Digital Library & 280 &
+  [[All: "student engagement"] OR [All: "learner engagement"]] AND
+  [[All: multimodal] OR [All: "multi-modal"]] AND
+  [[All: fusion] OR [All: "cross-attention"]] AND
+  [[All: "real-time"] OR [All: classroom]] AND
+  [[All: detection] OR [All: assessment]]
+  Published: 2014--2026 \\[4pt]
+
+  ScienceDirect & 340 &
+  Title/abstract/keywords: ("student engagement" OR "learner engagement") AND
+  (multimodal OR "multimodal fusion") AND ("real-time" OR classroom) AND
+  (detection OR assessment)
+  Date: 2014--2026; Article type: Research articles \\[4pt]
+
+  SpringerLink & 310 &
+  Query: ("student engagement" multimodal fusion "real-time" classroom detection)
+  Content type: Article, Conference paper; Date: 2014--2026 \\[4pt]
+
+  ERIC & 237 &
+  (student engagement AND multimodal AND (classroom OR "real-time") AND
+  (detection OR assessment OR recognition))
+  Source: Peer-reviewed; Publication date: 2014--2026 \\[4pt]
+
+  Hand-search & 31 &
+  Reference lists of 5 highest-citation retrieved papers screened manually
+  for additional eligible studies \\
+
+\end{longtable}
+
+%% â”€â”€ Bibliography â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+\bibliographystyle{unsrtnat}
+\bibliography{references}
+
+\end{document}
